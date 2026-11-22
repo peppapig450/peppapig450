@@ -1,6 +1,6 @@
 ## Info 
 
-Hi there, I'm Nick a first year Computer Science Major.
+Hi there, I'm Nick.
 
 
 <details>
