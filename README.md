@@ -1,5 +1,7 @@
-<h1 align="center"> hi, i'm nick <a href="#"><img src = "https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width = 30px><a/></h1>
-
+<h1 align="center">
+  hi, i'm nick
+  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30" alt="👋">
+</h1>
 
 ```bash
 #!/usr/bin/env bash
@@ -12,6 +14,7 @@ declare -Ar ABOUT_ME=(
 ```
 
 <h2 align="center"> stuff i use! </h2>
+
 ```rust
 mod languages;
 ```
