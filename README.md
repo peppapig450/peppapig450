@@ -10,6 +10,9 @@ declare -Ar ABOUT_ME=(
   [focus]='problem solving'
 )
 ```
+
+## Stuff I use!
+---
 ```cpp
 namespace languages {}
 ```
