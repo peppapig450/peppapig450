@@ -56,7 +56,7 @@ from skills import scientific_computing
 ![Systems](https://go-skill-icons.vercel.app/api/icons?i=cmake,systemd,qemu,virtualbox,wireshark)
 
 ```bash
-environment::initialize
+source ~/.config/env.sh
 ```
 ![Environment](https://go-skill-icons.vercel.app/api/icons?i=vscode,kitty,wezterm,hyprland)
 
