@@ -10,7 +10,12 @@ declare -Ar ABOUT_ME=(
   [focus]='problem solving'
 )
 ```
+```cpp
+namespace languages {}
+```
+![Languages](https://go-skill-icons.vercel.app/api/icons?i=bash,cpp,rust,python,typescript,javascript,c,powershell,perl,lua,html,css)
 
+```
 <!--
 <a href="https://github.com/peppapig450?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=peppapig450&theme=gotham&show_icons=true&count_private=true
 &hide_border=true"  width="48%" alt="@peppapig450's github-readme-stats"/></a>
