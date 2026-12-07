@@ -12,8 +12,8 @@ declare -Ar ABOUT_ME=(
 ```
 
 ## Stuff I use!
-```cpp
-namespace languages {}
+```rust
+mod languages;
 ```
 ![Languages](https://go-skill-icons.vercel.app/api/icons?i=bash,cpp,rust,python,typescript,javascript,c,powershell,perl,lua)
 
@@ -27,40 +27,40 @@ declare -ar OPERATING_SYSTEMS=()
 ```
 ![Operating Systems](https://go-skill-icons.vercel.app/api/icons?i=linux,gentoo,windows,macos,arch,ubuntu,debian,wsl)
 
-```c
-#define SECTION "systems & tooling"
+```cpp
+namespace tools::development {}
 ```
-![Systems](https://go-skill-icons.vercel.app/api/icons?i=cmake,systemd,qemu,virtualbox,htop,wireshark)
-
-```bash
-environment::initialize
-```
-![Environment](https://go-skill-icons.vercel.app/api/icons?i=vscode,kitty,wezterm,hyprland)
-
-```python
-import scientific_computing as science
-```
-![Scientific Computing](https://go-skill-icons.vercel.app/api/icons?i=numpy,scipy,pandas,polars,matplotlib,seaborn,scikitlearn,jupyter)
+![Tools](https://go-skill-icons.vercel.app/api/icons?i=git,github,pnpm,npm,pypi,graphql,regex,playwright,lighthouse)
 
 ```typescript
 const section = "web development" as const;
 ```
 ![Web Development](https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,expressjs,tailwindcss,astro,nodejs,vite,html,css)
 
-```bash
-infrastructure::deploy
+```terraform
+module "infrastructure" {}
 ```
-![Infrastructure](https://go-skill-icons.vercel.app/api/icons?i=cloudflare,aws,gcp,docker,nginx,githubactions,githubpages,vercel)
+![Infrastructure](https://go-skill-icons.vercel.app/api/icons?i=cloudflare,aws,gcp,docker,nginx,githubactions,githubpages,vercel,terraform)
+
+```python
+from skills import scientific_computing
+```
+![Scientific Computing](https://go-skill-icons.vercel.app/api/icons?i=numpy,scipy,pandas,polars,matplotlib,seaborn,scikitlearn,jupyter)
+
+```c
+#define SECTION "systems & tooling"
+```
+![Systems](https://go-skill-icons.vercel.app/api/icons?i=cmake,systemd,qemu,virtualbox,wireshark)
+
+```bash
+environment::initialize
+```
+![Environment](https://go-skill-icons.vercel.app/api/icons?i=vscode,kitty,wezterm,hyprland)
 
 ```sql
 SELECT * FROM databases;
 ```
 ![Databases](https://go-skill-icons.vercel.app/api/icons?i=mysql,postgresql,mongodb,sqlite)
-
-```perl
-package Development::Tools;
-```
-![Tools](https://go-skill-icons.vercel.app/api/icons?i=git,github,pnpm,npm,pypi,graphql,regex,playwright,lighthouse)
 
 <!--
 <a href="https://github.com/peppapig450?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=peppapig450&theme=gotham&show_icons=true&count_private=true
