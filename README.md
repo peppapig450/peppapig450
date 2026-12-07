@@ -11,7 +11,7 @@ declare -Ar ABOUT_ME=(
 )
 ```
 
-## Stuff I use!
+<h2 align="center"> stuff i use! </h2>
 ```rust
 mod languages;
 ```
