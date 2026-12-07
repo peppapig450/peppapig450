@@ -12,7 +12,7 @@ declare -Ar ABOUT_ME=(
   [focus]='problem solving'
 )
 ```
-
+<br>
 <h2 align="center"> stuff i use! </h2>
 
 ```rust
