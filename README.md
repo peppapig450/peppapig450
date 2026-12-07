@@ -12,7 +12,6 @@ declare -Ar ABOUT_ME=(
 ```
 
 ## Stuff I use!
----
 ```cpp
 namespace languages {}
 ```
