@@ -23,7 +23,7 @@ mod languages;
 ```python
 @section("artificial intelligence")
 ```
-![AI](https://go-skill-icons.vercel.app/api/icons?i=codex,antigravity,claudecode,gemini,chatgpt,mcp,langchain,huggingface,ollama)
+![AI](https://go-skill-icons.vercel.app/api/icons?i=codex,antigravity,claudecode,gemini,chatgpt,mcp,nvidia,langchain,huggingface,ollama)
 
 ```bash
 declare -ar OPERATING_SYSTEMS=()
